@@ -26,6 +26,11 @@ import com.kronifyapp.domain.usecase.GetBusinessReviewsUseCase
 import com.kronifyapp.domain.usecase.GetBusinessAgendaUseCase
 import com.kronifyapp.domain.usecase.GetClientAppointmentHistoryUseCase
 import com.kronifyapp.domain.usecase.GetRecentBusinessesUseCase
+import com.kronifyapp.domain.usecase.UpdateAppointmentStatusUseCase
+import com.kronifyapp.domain.usecase.RescheduleBusinessAppointmentUseCase
+import com.kronifyapp.domain.usecase.CancelClientAppointmentUseCase
+import com.kronifyapp.domain.usecase.RescheduleClientAppointmentUseCase
+import com.kronifyapp.domain.usecase.GetAppointmentAvailabilityUseCase
 import com.kronifyapp.domain.usecase.GetBusinessUseCase
 import com.kronifyapp.domain.usecase.GetCurrentPlanUseCase
 import com.kronifyapp.domain.usecase.GetMyEmployeeUseCase
@@ -90,6 +95,11 @@ object UseCaseModule {
     @Provides fun provideGetBusinessAgendaUseCase(repository: AppointmentRepository) = GetBusinessAgendaUseCase(repository)
     @Provides fun provideGetClientAppointmentHistoryUseCase(repository: AppointmentRepository) = GetClientAppointmentHistoryUseCase(repository)
     @Provides fun provideGetRecentBusinessesUseCase(repository: AppointmentRepository) = GetRecentBusinessesUseCase(repository)
+    @Provides fun provideUpdateAppointmentStatusUseCase(repository: AppointmentRepository) = UpdateAppointmentStatusUseCase(repository)
+    @Provides fun provideRescheduleBusinessAppointmentUseCase(repository: AppointmentRepository) = RescheduleBusinessAppointmentUseCase(repository)
+    @Provides fun provideCancelClientAppointmentUseCase(repository: AppointmentRepository) = CancelClientAppointmentUseCase(repository)
+    @Provides fun provideRescheduleClientAppointmentUseCase(repository: AppointmentRepository) = RescheduleClientAppointmentUseCase(repository)
+    @Provides fun provideGetAppointmentAvailabilityUseCase(repository: AppointmentRepository) = GetAppointmentAvailabilityUseCase(repository)
     @Provides fun provideListServicesUseCase(repository: ServiceRepository) = ListServicesUseCase(repository)
     @Provides fun provideCreateServiceUseCase(repository: ServiceRepository) = CreateServiceUseCase(repository)
     @Provides fun provideUpdateServiceUseCase(repository: ServiceRepository) = UpdateServiceUseCase(repository)
